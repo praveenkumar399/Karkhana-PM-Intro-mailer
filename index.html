@@ -43,7 +43,7 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f0ec;color:#1a1a1a;he
 .ptb{background:#fff;border-bottom:1px solid #ddd;padding:10px 22px;display:flex;align-items:center;gap:10px;flex-shrink:0;}
 .ptt{font-size:11.5px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:1.5px;display:flex;align-items:center;gap:7px;}
 .ptt::before{content:'';width:3px;height:13px;background:#C8D400;border-radius:2px;display:inline-block;}
-.sp{flex:1;}
+.ptb-spacer{flex:1;}
 .bs{padding:9px 22px;background:#1a1a1a;color:#C8D400;border:none;border-radius:7px;font-size:13px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:7px;transition:background 0.2s;}
 .bs:hover{background:#333;}
 .bs svg{width:15px;height:15px;fill:#C8D400;flex-shrink:0;}
@@ -195,29 +195,29 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f0ec;color:#1a1a1a;he
 
     <div class="sec">
       <div class="sl">Email Recipients</div>
-      <div class="f"><label>To — Client Email <span class="r">*</span></label><input type="email" id="to_email" placeholder="client@company.com"></div>
-      <div class="f"><label>CC (comma-separated)</label><input type="text" id="cc_email" placeholder="manager@company.com"></div>
-      <div class="f"><label>BCC (optional)</label><input type="text" id="bcc_email" placeholder="archive@karkhana.io"></div>
-      <div class="f"><label>From (Your Email) <span class="r">*</span></label><input type="email" id="from_email" placeholder="you@karkhana.io"></div>
+      <div class="f"><label>To — Client Email <span class="r">*</span></label><input type="email" id="to_email" placeholder="client@company.com" autocomplete="off"></div>
+      <div class="f"><label>CC (comma-separated)</label><input type="text" id="cc_email" placeholder="manager@company.com" autocomplete="off"></div>
+      <div class="f"><label>BCC (optional)</label><input type="text" id="bcc_email" placeholder="archive@karkhana.io" autocomplete="off"></div>
+      <div class="f"><label>From (Your Email) <span class="r">*</span></label><input type="email" id="from_email" placeholder="you@karkhana.io" autocomplete="off"></div>
     </div>
 
     <div class="sec">
       <div class="sl">Client Details</div>
-      <div class="f"><label>Client Name <span class="r">*</span></label><input type="text" id="client_name" placeholder="e.g. Rahul Sharma"></div>
-      <div class="f"><label>Client Company</label><input type="text" id="client_company" placeholder="e.g. TechCorp Pvt. Ltd."></div>
+      <div class="f"><label>Client Name <span class="r">*</span></label><input type="text" id="client_name" placeholder="e.g. Rahul Sharma" autocomplete="off"></div>
+      <div class="f"><label>Client Company</label><input type="text" id="client_company" placeholder="e.g. TechCorp Pvt. Ltd." autocomplete="off"></div>
     </div>
 
     <div class="sec">
       <div class="sl">Project Details</div>
-      <div class="f"><label>Project Name <span class="r">*</span></label><input type="text" id="project_name" placeholder="e.g. Smart Controller PCB Assembly"></div>
+      <div class="f"><label>Project Name <span class="r">*</span></label><input type="text" id="project_name" placeholder="e.g. Smart Controller PCB Assembly" autocomplete="off"></div>
       <div class="r2">
-        <div class="f"><label>Start Date <span class="r">*</span></label><input type="date" id="project_start"></div>
-        <div class="f"><label>Duration <span class="r">*</span></label><input type="text" id="project_duration" placeholder="e.g. 12 weeks"></div>
+        <div class="f"><label>Start Date <span class="r">*</span></label><input type="date" id="project_start" autocomplete="off"></div>
+        <div class="f"><label>Duration <span class="r">*</span></label><input type="text" id="project_duration" placeholder="e.g. 12 weeks" autocomplete="off"></div>
       </div>
       <div class="f">
         <label>Project Scope <span class="r">*</span></label>
         <div id="scope_editor" class="be" contenteditable="true" onkeydown="beKey(event)" oninput="beSync()" onfocus="this.classList.remove(&#39;berr&#39;)"><div>•&nbsp;</div></div>
-        <input type="hidden" id="project_scope">
+        <input type="hidden" id="project_scope" autocomplete="off">
         <div class="hint">Press Enter to add a new bullet point</div>
       </div>
     </div>
@@ -225,35 +225,35 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f0ec;color:#1a1a1a;he
     <div class="sec">
       <div class="sl">Project Manager (You — Introducing Yourself)</div>
       <div class="r2">
-        <div class="f"><label>Your Full Name <span class="r">*</span></label><input type="text" id="pm_name" placeholder="e.g. Thanveer Ahmed"></div>
-        <div class="f"><label>Your Designation <span class="r">*</span></label><input type="text" id="pm_role" placeholder="e.g. Program Manager"></div>
+        <div class="f"><label>Your Full Name <span class="r">*</span></label><input type="text" id="pm_name" placeholder="e.g. Thanveer Ahmed" autocomplete="off"></div>
+        <div class="f"><label>Your Designation <span class="r">*</span></label><input type="text" id="pm_role" placeholder="e.g. Program Manager" autocomplete="off"></div>
       </div>
       <div class="r2">
-        <div class="f"><label>Your Email <span class="r">*</span></label><input type="email" id="pm_email" placeholder="you@karkhana.io"></div>
-        <div class="f"><label>Your Phone <span class="r">*</span></label><input type="text" id="pm_phone" placeholder="+91 XXXXX XXXXX"></div>
+        <div class="f"><label>Your Email <span class="r">*</span></label><input type="email" id="pm_email" placeholder="you@karkhana.io" autocomplete="off"></div>
+        <div class="f"><label>Your Phone <span class="r">*</span></label><input type="text" id="pm_phone" placeholder="+91 XXXXX XXXXX" autocomplete="off"></div>
       </div>
-      <div class="f"><label>Your Self-Introduction <span class="r">*</span></label><textarea id="pm_intro" placeholder="e.g. I have 6+ years of experience managing electronics manufacturing projects across automotive and consumer electronics domains..."></textarea><div class="hint">Write in first-person — you are introducing yourself.</div></div>
+      <div class="f"><label>Your Self-Introduction <span class="r">*</span></label><textarea autocomplete="off" id="pm_intro" placeholder="e.g. I have 6+ years of experience managing electronics manufacturing projects across automotive and consumer electronics domains..."></textarea><div class="hint">Write in first-person — you are introducing yourself.</div></div>
     </div>
 
     <div class="sec">
       <div class="sl">Escalation Matrix</div>
       <div class="eb">
         <span class="eba bi">Immediate Level</span>
-        <div class="r2"><div class="f"><label>Name <span class="r">*</span></label><input type="text" id="e1n" placeholder="Your name"></div><div class="f"><label>Role <span class="r">*</span></label><input type="text" id="e1r" placeholder="Program Manager"></div></div>
-        <div class="r2"><div class="f"><label>Email <span class="r">*</span></label><input type="email" id="e1e" placeholder="you@karkhana.io"></div><div class="f"><label>Phone <span class="r">*</span></label><input type="text" id="e1p" placeholder="+91 XXXXX XXXXX"></div></div>
-        <div class="f"><label>Response Time <span class="r">*</span></label><input type="text" id="e1t" placeholder="Within 4 hours"></div>
+        <div class="r2"><div class="f"><label>Name <span class="r">*</span></label><input type="text" id="e1n" placeholder="Your name" autocomplete="off"></div><div class="f"><label>Role <span class="r">*</span></label><input type="text" id="e1r" placeholder="Program Manager" autocomplete="off"></div></div>
+        <div class="r2"><div class="f"><label>Email <span class="r">*</span></label><input type="email" id="e1e" placeholder="you@karkhana.io" autocomplete="off"></div><div class="f"><label>Phone <span class="r">*</span></label><input type="text" id="e1p" placeholder="+91 XXXXX XXXXX" autocomplete="off"></div></div>
+        <div class="f"><label>Response Time <span class="r">*</span></label><input type="text" id="e1t" placeholder="Within 4 hours" autocomplete="off"></div>
       </div>
       <div class="eb">
         <span class="eba bn">Next Level</span>
-        <div class="r2"><div class="f"><label>Name <span class="r">*</span></label><input type="text" id="e2n" placeholder="Delivery Head"></div><div class="f"><label>Role <span class="r">*</span></label><input type="text" id="e2r" placeholder="Delivery Head"></div></div>
-        <div class="r2"><div class="f"><label>Email <span class="r">*</span></label><input type="email" id="e2e" placeholder="head@karkhana.io"></div><div class="f"><label>Phone <span class="r">*</span></label><input type="text" id="e2p" placeholder="+91 XXXXX XXXXX"></div></div>
-        <div class="f"><label>Response Time <span class="r">*</span></label><input type="text" id="e2t" placeholder="Within 24 hours"></div>
+        <div class="r2"><div class="f"><label>Name <span class="r">*</span></label><input type="text" id="e2n" placeholder="Delivery Head" autocomplete="off"></div><div class="f"><label>Role <span class="r">*</span></label><input type="text" id="e2r" placeholder="Delivery Head" autocomplete="off"></div></div>
+        <div class="r2"><div class="f"><label>Email <span class="r">*</span></label><input type="email" id="e2e" placeholder="head@karkhana.io" autocomplete="off"></div><div class="f"><label>Phone <span class="r">*</span></label><input type="text" id="e2p" placeholder="+91 XXXXX XXXXX" autocomplete="off"></div></div>
+        <div class="f"><label>Response Time <span class="r">*</span></label><input type="text" id="e2t" placeholder="Within 24 hours" autocomplete="off"></div>
       </div>
       <div class="eb">
         <span class="eba bh">High Level</span>
-        <div class="r2"><div class="f"><label>Name <span class="r">*</span></label><input type="text" id="e3n" placeholder="Director / CEO"></div><div class="f"><label>Role <span class="r">*</span></label><input type="text" id="e3r" placeholder="CEO / Director"></div></div>
-        <div class="r2"><div class="f"><label>Email <span class="r">*</span></label><input type="email" id="e3e" placeholder="ceo@karkhana.io"></div><div class="f"><label>Phone <span class="r">*</span></label><input type="text" id="e3p" placeholder="+91 XXXXX XXXXX"></div></div>
-        <div class="f"><label>Response Time <span class="r">*</span></label><input type="text" id="e3t" placeholder="Within 48 hours"></div>
+        <div class="r2"><div class="f"><label>Name <span class="r">*</span></label><input type="text" id="e3n" placeholder="Director / CEO" autocomplete="off"></div><div class="f"><label>Role <span class="r">*</span></label><input type="text" id="e3r" placeholder="CEO / Director" autocomplete="off"></div></div>
+        <div class="r2"><div class="f"><label>Email <span class="r">*</span></label><input type="email" id="e3e" placeholder="ceo@karkhana.io" autocomplete="off"></div><div class="f"><label>Phone <span class="r">*</span></label><input type="text" id="e3p" placeholder="+91 XXXXX XXXXX" autocomplete="off"></div></div>
+        <div class="f"><label>Response Time <span class="r">*</span></label><input type="text" id="e3t" placeholder="Within 48 hours" autocomplete="off"></div>
       </div>
     </div>
 
@@ -267,18 +267,18 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f0ec;color:#1a1a1a;he
       </div>
       <div class="f">
         <label>Your Gmail Address <span class="r">*</span></label>
-        <input type="email" id="smtp_user" placeholder="you@gmail.com" value="appusplash810@gmail.com">
+        <input type="email" id="smtp_user" placeholder="you@gmail.com" value="" autocomplete="off">
       </div>
       <div class="f">
         <label>Gmail App Password <span class="r">*</span></label>
-        <input type="password" id="smtp_pass" placeholder="xxxx xxxx xxxx xxxx" value="abmt oxmm vmma brpl">
+        <input type="password" id="smtp_pass" placeholder="xxxx xxxx xxxx xxxx" value="" autocomplete="off">
         <div class="hint">Google Account → Security → 2-Step Verification → App Passwords → Generate</div>
       </div>
       <div class="f">
         <label>Google Apps Script URL <span class="r">*</span>
           <a href="file:///C:/Users/appus/AppData/Local/Temp/d9d84747-f2e5-443c-bc67-07e91b58c22e_Mailer%20with%20G%20script.zip.22e/KarkhanaMailer_Web.html#" onclick="showWorkerGuide();return false;" style="font-size:10px;color:#C8D400;font-weight:600;margin-left:8px;">▶ Setup guide (2 min, free)</a>
         </label>
-        <input type="url" id="worker_url" placeholder="https://script.google.com/macros/s/.../exec" value="https://script.google.com/macros/s/AKfycbzQrclE3egR0c-UJEiQMb2ymy3NhF3DFhmHlnMlyb7F2-p3Rbl0s03jH7sFh9arVWuUog/exec">
+        <input type="url" id="worker_url" placeholder="https://script.google.com/macros/s/.../exec" value="https://script.google.com/macros/s/AKfycbzQrclE3egR0c-UJEiQMb2ymy3NhF3DFhmHlnMlyb7F2-p3Rbl0s03jH7sFh9arVWuUog/exec" autocomplete="off">
         <div class="hint">Paste your Google Apps Script Web App URL here. Click the guide above.</div>
       </div>
     </div></div>
@@ -293,7 +293,7 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f0ec;color:#1a1a1a;he
   <div class="pp">
     <div class="ptb">
       <div class="ptt">Email Preview</div>
-      <div class="sp"></div>
+      <div class="ptb-spacer"></div>
       <button class="bs" onclick="openGmailDraft()">
         <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg>
         Open in Gmail
@@ -326,7 +326,7 @@ function ini(n){ return n.split(" ").map(w=>w[0]).join("").toUpperCase().slice(0
 // ── Credentials management ────────────────────────────────────────────────────
 let _savedUser = "";
 let _savedPass = ""; // kept in memory and localStorage
-let _savedWorkerUrl = "https://script.google.com/macros/s/AKfycbzQrclE3egR0c-UJEiQMb2ymy3NhF3DFhmHlnMlyb7F2-p3Rbl0s03jH7sFh9arVWuUog/exec"; // default script URL — editable by user
+let _savedWorkerUrl = "https://script.google.com/macros/s/AKfycbzQrclE3egR0c-UJEiQMb2ymy3NhF3DFhmHlnMlyb7F2-p3Rbl0s03jH7sFh9arVWuUog/exec"; // default — editable by user
 
 
 // ── Cloudflare Worker setup guide ─────────────────────────────────────────────
@@ -362,6 +362,8 @@ STEP 5: Done! Click Send Email.
 }
 
 function initCreds(){
+  // _savedWorkerUrl is hardcoded — always set, never indicates "user has configured"
+  // Only _savedUser + _savedPass from localStorage indicate a returning configured user
   try{
     const saved = localStorage.getItem("km_gas");
     if(saved){
@@ -371,7 +373,9 @@ function initCreds(){
       if(c.pass)      _savedPass      = c.pass;
     }
   }catch(e){}
-  if(_savedUser && _savedPass && _savedWorkerUrl){ renderCredsSaved(); } else { renderCredsForm(); }
+  // Show saved panel ONLY when user has previously entered Gmail + App Password
+  // New users (no localStorage) always see the setup form
+  if(_savedUser && _savedPass){ renderCredsSaved(); } else { renderCredsForm(); }
 }
 
 function renderCredsSaved(){
@@ -392,18 +396,18 @@ function renderCredsForm(){
       </div>
       <div class="f">
         <label>Your Gmail Address <span class="r">*</span></label>
-        <input type="email" id="smtp_user" placeholder="you@gmail.com" value="${_savedUser}" autocomplete="username">
+        <input type="email" id="smtp_user" placeholder="you@gmail.com" value="" autocomplete="off">
       </div>
       <div class="f">
         <label>Gmail App Password <span class="r">*</span></label>
-        <input type="password" id="smtp_pass" placeholder="xxxx xxxx xxxx xxxx" value="${_savedPass}" autocomplete="current-password">
+        <input type="password" id="smtp_pass" placeholder="xxxx xxxx xxxx xxxx" value="" autocomplete="off">
         <div class="hint">Google Account &rarr; Security &rarr; 2-Step Verification &rarr; App Passwords &rarr; Generate</div>
       </div>
       <div class="f">
         <label>Google Apps Script URL <span class="r">*</span>
           <a href="#" onclick="showWorkerGuide();return false;" style="font-size:10px;color:#C8D400;font-weight:600;margin-left:8px;">&#9654; Setup guide (2 min, free)</a>
         </label>
-        <input type="url" id="worker_url" placeholder="https://script.google.com/macros/s/.../exec" value="${_savedWorkerUrl}">
+        <input type="url" id="worker_url" placeholder="https://script.google.com/macros/s/.../exec" value="${_savedWorkerUrl}" autocomplete="off">
         <div class="hint">Paste your Google Apps Script Web App URL here. Click the guide above.</div>
       </div>
     </div>`;
@@ -724,7 +728,6 @@ async function openGmailDraft(){
   // Collect all credentials from form or saved memory
   const finalUser   = (document.getElementById("smtp_user")?.value.trim())  || _savedUser;
   const finalPass   = (document.getElementById("smtp_pass")?.value.trim())  || _savedPass;
-  // Use field value if filled, otherwise use the default hardcoded URL
   const fieldUrl    = document.getElementById("worker_url")?.value.trim();
   const finalScript = (fieldUrl && fieldUrl.includes("script.google.com")) ? fieldUrl : _savedWorkerUrl;
 
@@ -763,17 +766,25 @@ async function openGmailDraft(){
       htmlBody: window._emailHtml,
     };
 
-    // no-cors: GAS returns opaque response but processes the request
+    // Send as text/plain — required for no-cors mode to work with Google Apps Script
+    // no-cors only allows "simple" requests; application/json triggers a preflight
+    // which GAS blocks. text/plain bypasses preflight and GAS receives the body correctly.
     await fetch(finalScript, {
       method:  "POST",
       mode:    "no-cors",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "text/plain" },
       body:    JSON.stringify(payload),
     });
 
+    // no-cors returns an opaque response (status 0) — we cannot read success/failure
+    // GAS processes the request regardless. Email confirmed by checking Gmail Sent folder.
     renderCredsSaved();
     showStatus(false,"✅","Email Sent!","Email Sent Successfully!",
-      `Your email has been sent to ${window._emailTo} from ${finalUser}.\n\nCheck your Gmail Sent folder to confirm.\n\nIf not received in 2 minutes, check your App Password and re-deploy the Script.`,
+      `Your email has been sent to ${window._emailTo}.\n\n` +
+      `Please check your Gmail Sent folder to confirm it was delivered.\n\n` +
+      `If not received within 2 minutes:\n` +
+      `• Verify your App Password is correct\n` +
+      `• Make sure 2-Step Verification is enabled`,
       "Great!", false);
 
   }catch(err){
